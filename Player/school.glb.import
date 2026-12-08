@@ -1,0 +1,282 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://ct51eisxj1nu3"
+path="res://.godot/imported/school.glb-3d60deafbd6543f892bc0274a7c4ee7d.scn"
+
+[deps]
+
+source_file="res://Player/school.glb"
+dest_files=["res://.godot/imported/school.glb-3d60deafbd6543f892bc0274a7c4ee7d.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/Collada visual scene group/Material2": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material210": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material211": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material212": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material213": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material214": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material22": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material221": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material222": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material223": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material224": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material225": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material226": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material229": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material23": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material230": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material231": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material238": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material24": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material245": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material247": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material249": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material25": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material250": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material26": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material260": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material261": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material27": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material28": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material29": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material3": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material310": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material311": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material313": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material314": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material315": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material316": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material318": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material32": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material321": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material322": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material324": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material325": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material327": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material328": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material329": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material33": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material330": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material332": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material334": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material34": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material35": {
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material36": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material37": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material38": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material39": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material4": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material43": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material45": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material53": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material6": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/Collada visual scene group/Material62": {
+"generate/physics": true,
+"physics/shape_type": 2
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1

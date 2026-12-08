@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dlqu108bfse3f"]
+
+[ext_resource type="PackedScene" uid="uid://dl20lqstrk1yo" path="res://Enemies/country_road_creature_rig.glb" id="1_vr648"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fvl5c"]
+radius = 1.6767578
+height = 5.153076
+
+[node name="SpiderMonster" type="Node3D" unique_id=133500209]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=499911340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6972934, 2.0683813, -0.08718753)
+shape = SubResource("CapsuleShape3D_fvl5c")
+
+[node name="Sketchfab_Scene" parent="." unique_id=136660583 instance=ExtResource("1_vr648")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6972934, 1.1920929e-07, -0.08718753)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="Sketchfab_Scene" unique_id=1439407675]
+
+[node name="RayCast3D" type="RayCast3D" parent="Sketchfab_Scene" unique_id=2062586255]

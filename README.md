@@ -1,29 +1,36 @@
-# First Person Starter ![Godot 4.2](https://img.shields.io/badge/godot-v4.2-%23478cbf)
-![Screenshot of FirstPersonStarter Template](https://i.imgur.com/gFDpPlj.png)
+# [Название твоей игры, например: Blind Stalker]
 
-FPS template for Godot to give starter content for a new or already existing project!
-> **Note**: Looking for Godot 3.x version? Checkout [`gd-3.x branch`](https://github.com/Whimfoome/godot-FirstPersonStarter/tree/gd-3.x).
+## Game concept
+**[Название игры]** is a 3D first-person survival horror game. The player explores a dark, eerie map and must survive and escape while hiding from a blind monster that hunts using sound and proximity.
 
-#### Includes:
-- 3D Character Controller
-  - Smooth Movement (Acceleration and Deceleration)
-  - Smooth Camera Rotation
-  - Handles Slopes
-  - Optional Sprinting
-  - Air Control
-  - Highly Modular
-  - Easily Adjustable from the Inspector
-  - Joypad Controller Support (Thanks to [florianvazelle](https://github.com/florianvazelle))
-- Example 3D Scene
+## Current progress
+- [x] Dark atmospheric map layout and basic environment geometry.
+- [x] First-person player movement (walking, sprinting, and camera look).
+- [x] Blind monster AI that patrols and reacts to the player (patrolling and basic chasing work, though navigation around corners still needs improvement).
+- [ ] Sound-based detection mechanics (footstep noise attracting the monster).
+- [ ] Win condition (exit door / escape trigger) and game-over screen.
+- [ ] Performance and FPS optimization for smoother gameplay on low-end devices.
 
-#### Project Controls:
-- Move with `W` `A` `S` `D` or `↑` `←` `↓` `→`
-- Jump with `Space`. Sprint with `Shift`
-- Unlock/Lock Mouse with `Shift + F1`
-- Close Game with `Esc`
-- *If you haven't imported the whole project, you should add them manually!*
+## Prototype screenshots
 
-#### Credits:
-- Grid Texture/s from [KenneyNL](https://www.kenney.nl/assets/prototype-textures)
-- To create this project I watched [Jeremy Bullock's Godot First Person Controller Series](https://www.youtube.com/watch?v=Etpq-d5af6M&list=PLTZoMpB5Z4aD-rCpluXsQjkGYgUGUZNIV)
-- Thanks to the awesome Godot community for being helpful to anyone with problems, for making amazing tutorials, for writing the documentation and being supportive.
+![Gameplay Screenshot 1](screenshots/screen1.png)
+*The player exploring the dark environment of the updated map.*
+
+![Gameplay Screenshot 2](screenshots/screen2.png)
+*Encountering the blind monster while trying to stay hidden and survive.*
+
+## How one feature works
+* **File path:** `[например: scripts/MonsterAI.gd или Assets/Scripts/EnemyAI.cs]`
+* **Function / Component:** `[например: _physics_process() или Update()]`
+* **How it works:** When the game runs, the script continuously checks the distance between the monster and the player (or detects movement triggers). If the player gets too close or enters the detection radius, the monster switches from its idle/patrol state to chasing the player's position. The player sees the monster turn toward them and start moving aggressively in their direction.
+* **Predicted change:** If I increase the detection radius variable by 50%, the monster will notice the player much earlier from across the map, making it significantly harder to sneak past and forcing the player to move slower.
+
+## Semester 2 roadmap
+
+| Feature | Description | Priority |
+| :--- | :--- | :--- |
+| Smarter Monster Pathfinding | Improve navigation mesh and obstacle avoidance so the blind monster does not get stuck on walls or corners. | High |
+| FPS & Performance Optimization | Optimize lighting, shadows, and 3D models to fix frame drops experienced in the current prototype. | High |
+| Sound Detection System | Make the blind monster react specifically to player footsteps and dropped objects rather than just distance. | High |
+| Escape & Win Condition | Add a locked exit door and keys across the map so the player has a clear goal to win the game. | Medium |
+| Sound Effects & UI | Add heartbeats, monster breathing, footsteps, and a proper main menu / game-over screen. | Low |

@@ -1,4 +1,4 @@
-<img width="1710" height="1107" alt="Screenshot 2026-12-21 at 19 32 21" src="https://github.com/user-attachments/assets/ac253fed-74d5-4d58-af96-6d73c49062d2" /><img width="1710" height="1107" alt="Screenshot 2026-12-21 at 19 32 56" src="https://github.com/user-attachments/assets/722e5e60-6939-4cff-88fc-fc753b330af3" /># [Название твоей игры, например: Blind Stalker]
+<img width="1710" height="1107" alt="Screenshot 2026-12-21 at 19 32 21" src="https://github.com/user-attachments/assets/ac253fed-74d5-4d58-af96-6d73c49062d2" /><img width="1710" height="1107" alt="Screenshot 2026-12-21 at 19 32 56" src="https://github.com/user-attachments/assets/722e5e60-6939-4cff-88fc-fc753b330af3" /> Blind stalker
 
 ## Game concept
 **[Название игры]** is a 3D first-person survival horror game. The player explores a dark, eerie map and must survive and escape while hiding from a blind monster that hunts using sound and proximity.

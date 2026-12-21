@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bdupkh0grwy27"]
+
+[ext_resource type="PackedScene" uid="uid://lqyku5wn2wo0" path="res://Player/MovementController.tscn" id="1_t1jcr"]
+[ext_resource type="PackedScene" uid="uid://b8drbos167vf8" path="res://Player/Head.tscn" id="2_41iu1"]
+[ext_resource type="Script" uid="uid://dvpiy7xtc0y0n" path="res://Player/Sprint.gd" id="3_bgqcu"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_qunjr"]
+size = Vector3(0.08996582, 0.17333984, 1)
+
+[node name="Player" unique_id=522926882 instance=ExtResource("1_t1jcr")]
+
+[node name="Head" parent="." index="1" unique_id=188270567 instance=ExtResource("2_41iu1")]
+
+[node name="RightArm" type="MeshInstance3D" parent="Head" index="1" unique_id=1942064202]
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.55, -0.32, -0.28, -0.35)
+mesh = SubResource("BoxMesh_qunjr")
+
+[node name="LeftArm" type="MeshInstance3D" parent="Head" index="2" unique_id=431282387]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0.32, -0.28, -0.35)
+mesh = SubResource("BoxMesh_qunjr")
+
+[node name="Sprint" type="Node" parent="." index="2" unique_id=1101810996]
+script = ExtResource("3_bgqcu")

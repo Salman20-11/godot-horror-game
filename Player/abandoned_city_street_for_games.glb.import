@@ -1,0 +1,297 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://4cwi4qkcue5l"
+path="res://.godot/imported/abandoned_city_street_for_games.glb-e6ce0da8bb7d26f34738289e904dc856.scn"
+
+[deps]
+
+source_file="res://Player/abandoned_city_street_for_games.glb"
+dest_files=["res://.godot/imported/abandoned_city_street_for_games.glb-e6ce0da8bb7d26f34738289e904dc856.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_001/Cube/Cube_Material_001_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_001/Cube_001_Material_003_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_001/Cube_002/Cube_002_Material_001_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_001/Cube_003/Cube_003_Material_003_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_001/Cube_004/Cube_004_Material_002_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_005/Cube_005_Material_003_0": {
+"generate/physics": true,
+"physics/shape_type": 2
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_005/Cube_006/Cube_006_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_007/Cube_007_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_007/Cube_008/Cube_008_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_009/Cube_009_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_009/Cube_010/Cube_010_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_011/Cube_011_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_012/Cube_012_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_013/Cube_013_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_014/Cube_014_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_015/Cube_015_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_016_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_017/Cube_017_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_018/Cube_018_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_019/Cube_019_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_032/Cube_032_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_016/Cube_039/Cube_039_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_020/Cube_020_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_021/Cube_021_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_022/Cube_022_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_023/Cube_023_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_024/Cube_024_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_024/Cube_025/Cube_025_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_027/Cube_026/Cube_026_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_027/Cube_027_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_027/Cube_028/Cube_028_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_027/Cube_029/Cube_029_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_027/Cube_030/Cube_030_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_031/Cube_031_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_033/Cube_033_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_034/Cube_034_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_034/Cube_035/Cube_035_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_036/Cube_036_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_036/Cube_037/Cube_037_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_038/Cube_038_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_040/Cube_040_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_041/Cube_041_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_042/Cube_042_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_042/Cube_043/Cube_043_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_044/Cube_044_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_045/Cube_045_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_045/Cube_046/Cube_046_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_048/Cube_047/Cube_047_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_048/Cube_048_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_048/Cube_049/Cube_049_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_048/Cube_050/Cube_050_Material_003_0": {
+"import/skip_import": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_062/Cube_062_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_063/Cube_063_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_064/Cube_064_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_065/Cube_065_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_066/Cube_066_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_068/Cube_067/Cube_067_Material_001_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Cube_068/Cube_068_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane/Plane_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane/Plane_Material_006_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_001/Plane_001_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_001/Plane_001_Material_006_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_002/Plane_002_Material_007_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_005/Plane_005_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_005/Plane_005_Material_006_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_006/Plane_006_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_006/Plane_006_Material_006_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_007/Plane_007_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_007/Plane_007_Material_006_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_008/Plane_008_Material_003_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_008/Plane_008_Material_006_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_009/Plane_009_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_010/Plane_010_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_011/Plane_011_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_012/Plane_012_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_013/Plane_013_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_014/Plane_014_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/Plane_015/Plane_015_��������������_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/node_0_001/node_0_001_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/node_0_003/node_0_003_Material_002_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/e35fb59c8d814b11b9637ef6233247b1_fbx/RootNode/node_0_004/node_0_004_Material_002_0": {
+"generate/physics": true
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=1
